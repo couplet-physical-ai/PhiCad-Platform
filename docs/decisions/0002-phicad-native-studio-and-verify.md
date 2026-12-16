@@ -18,7 +18,7 @@ PhiCad is a GPL-3.0 KiCad fork with native board editing, transactions, save/ref
    - **Verify** runs or presents deterministic checks against that same project and its exact artifacts.
 3. **There is one native authority and one native diagnostic origin.** Canonical manifests use `kicad` for PhiCad/KiCad findings. They do not create separate `studio`, `verify`, or `openpcb` checker lanes for one engine.
 4. **Circuit JSON remains the versioned interchange/build artifact.** V1 Verify inspects the caller-supplied bytes without reevaluating TSX.
-5. **A thin, separate MIT web surface may preview Circuit JSON and collect review intent.** It is not a second native editor, does not own manufacturing export, and does not import OpenPCB code.
+5. **A thin, separate Apache-2.0 web surface may preview Circuit JSON and collect review intent.** It is not a second native editor, does not own manufacturing export, and does not import OpenPCB code.
 6. **Cross-view handoffs stay data-only and fail closed.** A request contains project/manifest identity, expected hashes and native revision, target view, and focus intent. Targets revalidate the manifest bytes and local project before opening.
 7. **Native materialization is explicitly unavailable in V1.** A future Circuit JSON-to-native operation must be planned, validated, transactional, cancellable, and create exactly one native revision plus one undo entry. Until then, no surface may claim Apply succeeded.
 8. **OpenPCB is not a product dependency.** Do not push to the separately licensed `couplet-physical-ai/PhiCad-Studio` fork or any `OpenPCB-app/*` remote. Do not vendor, copy, or port OpenPCB code.

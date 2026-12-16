@@ -9,7 +9,7 @@ PhiCad Platform assembles exact external components without erasing their reposi
 3. **tscircuit packages** — exact permissively licensed packages used by Circuit Engine. Preserve each package notice.
 4. **Circuit JSON** — ISC interchange package/artifact conventions; preserve its identity and notice.
 5. **Phi** — external sole AI harness; not copied into this archive.
-6. **Circuit Preview** — planned thin MIT web surface; review separately if/when source is added.
+6. **Circuit Preview** — planned thin Apache-2.0 web surface; review separately if/when source is added.
 
 ## Archive behavior
 

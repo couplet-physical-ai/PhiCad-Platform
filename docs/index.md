@@ -8,7 +8,7 @@ PhiCad Platform combines separate, exactly pinned systems without inventing a se
 |---|---|---|
 | **Phi** | Sole AI harness and MCP client | Prompts, tool selection, permissions, explanations |
 | **Circuit Engine** | tscircuit exact package graph | TSX build and Circuit JSON diagnostics |
-| **Circuit Preview** | Planned thin MIT web surface | Preview and review intent only |
+| **Circuit Preview** | Planned thin Apache-2.0 web surface | Preview and review intent only |
 | **PhiCad Studio** | Studio view of the PhiCad/KiCad application | Native project editing and export |
 | **PhiCad Verify** | Verify view of the same PhiCad application | Native checks and evidence |
 | **PhiCad Platform** | This repository | Manifests, locks, launch, installer, docs, evidence |

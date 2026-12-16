@@ -6,7 +6,7 @@ PhiCad Platform is the integration repository, not a monorepo for engines.
 |---|---|---|
 | AI harness | Phi | External pinned harness; sole MCP client |
 | Circuit build | Circuit Engine | Upstream tscircuit runtime pinned via npm: https://github.com/tscircuit/tscircuit |
-| Browser review | Circuit Preview | Planned separate thin MIT web surface |
+| Browser review | Circuit Preview | Planned separate thin Apache-2.0 web surface |
 | Native editing | PhiCad Studio | Studio mode of `couplet-physical-ai/PhiCad` |
 | Native checking | PhiCad Verify | Verify mode/service of the same `couplet-physical-ai/PhiCad` commit |
 | Contracts/install/evidence | PhiCad Platform | This repository |

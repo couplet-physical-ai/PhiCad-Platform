@@ -9,7 +9,7 @@ The developer preview is an integration-review checkpoint, not a usable signed p
 - PhiCad PhiCad native apply protocol supplies the plan protocol; an older installed build may lack it. That returns unavailable with a reason, not a fabricated plan.
 - Verify does not create a native project, revision, history entry, or manufacturing-authoritative export.
 - The stable `studio` and `verify` targets share one PhiCad executable; complete mode-specific focus behavior depends on a fixed reviewed launcher.
-- The `preview` target needs a separately installed MIT review surface configured with `PHICAD_CIRCUIT_PREVIEW`. Without it, Preview is unavailable with a reason. Platform does not bundle or claim a mature preview editor.
+- The `preview` target needs a separately installed Apache-2.0 review surface configured with `PHICAD_CIRCUIT_PREVIEW`. Without it, Preview is unavailable with a reason. Platform does not bundle or claim a mature preview editor.
 
 ## Installation and distribution
 

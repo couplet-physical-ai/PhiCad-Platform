@@ -11,7 +11,7 @@ Phi                    sole AI harness, MCP client, permissions
   ▼
 Circuit Engine         pinned tscircuit runtime, TSX → Circuit JSON
   │
-  ├──► Circuit Preview         thin MIT web review surface; no native authority
+  ├──► Circuit Preview         thin Apache-2.0 web review surface; no native authority
   │
   ▼
 PhiCad                 one GPL-3.0 KiCad-native application family
@@ -30,7 +30,7 @@ A Verify run stops before native materialization: it checks exact caller-supplie
 |---|---|---|
 | Prompting, model access, tool selection, approvals | Phi | Sole AI harness; credentials never travel in manifests or handoffs. |
 | Authored TSX and deterministic build | Circuit Engine / tscircuit | Isolated exact package graph; Circuit JSON is the interchange artifact. |
-| Browser preview and review intent | Circuit Preview | Thin MIT surface; no native persistence, DRC authority, or manufacturing export. |
+| Browser preview and review intent | Circuit Preview | Thin Apache-2.0 surface; no native persistence, DRC authority, or manufacturing export. |
 | Native schematic and PCB project | PhiCad Studio view | KiCad/PhiCad project bytes and native revision. |
 | Native checks and evidence | PhiCad Verify view | Same installed PhiCad source and native artifact, canonical origin `kicad`. |
 | Compatibility, manifests, launch, installer, evidence | PhiCad Platform | Exact locks and fail-closed adapters; no copied engine source. |
@@ -75,7 +75,7 @@ Until that evidence exists, preview and Verify success are not evidence of an ap
 - PhiCad Platform owns orchestration and contracts.
 - PhiCad owns both native product views and retains its GPL-3.0/KiCad notices.
 - tscircuit/Circuit JSON packages retain their permissive notices.
-- Web preview is a separate thin MIT surface, configured only through `PHICAD_CIRCUIT_PREVIEW`.
+- Web preview is a separate thin Apache-2.0 surface, configured only through `PHICAD_CIRCUIT_PREVIEW`.
 - The `couplet-physical-ai/PhiCad-Studio` fork exists as a **separately licensed tool**, out of scope for the shipped release. Neither it nor OpenPCB is a current product component or push target. Do not push to that repository or `OpenPCB-app/*`, or copy/port OpenPCB code.
 
 See [ADR 0002](../decisions/0002-phicad-native-studio-and-verify.md).
